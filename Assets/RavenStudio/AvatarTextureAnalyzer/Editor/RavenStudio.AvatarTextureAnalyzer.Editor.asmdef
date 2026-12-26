@@ -1,0 +1,6 @@
+{
+  "name": "RavenStudio.AvatarTextureAnalyzer.Editor",
+  "rootNamespace": "RavenStudio.AvatarTextures",
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
