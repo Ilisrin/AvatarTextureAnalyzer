@@ -4,6 +4,8 @@ Unityでアバターを選ぶと、どのテクスチャがどの衣装や顔の
 
 **0.1.0 プレビュー**　Unity Editor 専用 ・ 日本語 / English ・ 追加パッケージ不要
 
+**[Unity 用パッケージをダウンロード（0.1.0）](https://github.com/Ilisrin/AvatarTextureAnalyzer/raw/refs/heads/main/Downloads/RavenStudio_AvatarTextureAnalyzer_0.1.0.unitypackage)**　[ファイルを確認](Downloads/RavenStudio_AvatarTextureAnalyzer_0.1.0.unitypackage)
+
 [English guide](Documentation~/English.md) · [テスト手順](Documentation~/Testing.md) · [変更履歴](CHANGELOG.md) · [MIT](LICENSE)
 
 ## 使い方
@@ -35,7 +37,7 @@ Unityでアバターを選ぶと、どのテクスチャがどの衣装や顔の
 - シェーダーが公開するテクスチャプロパティを調べます。描画時に使われない割り当ても含む場合があります。アニメーションによる差し替え、MaterialPropertyBlock、ビルド後の統合結果、VRC メニューの全状態は追跡しません。
 - 使用するのは現在の Unity Editor 上の graphicsFormat とミップ数です。GPU の実測常駐量、VRChat のダウンロードサイズ、ビルド後のサイズは分かりません。CPU 側コピー、アライメント、ストリーミングの変動は含みません。算出できない画像は合計から除外します。
 - 追加通信や自動保存はありません。表示言語だけを EditorPrefs に保存します。**CSV には素材名とパスが含まれます。** 公開前に内容を確認してください。
-- Unity 2022.3.22f1 と 6000.5.10f1 の参照 DLL に対してコンパイルを確認しました。初版の Unity 実機操作と個別のシェーダーの互換性は未確認です。
+- Windows の Unity 2022.3.22f1 で配布ファイルをインポートし、Standard シェーダーのテストデータで解析と参照先の表示を確認しました。Unity 6000.5.10f1 は参照 DLL でのコンパイルのみ確認済みです。実アバターや Poiyomi での動作は未確認です。
 
 ## 開発に参加する
 
